@@ -1,0 +1,12 @@
+{
+  "name": "GCC15",
+  "build": { "dockerfile": "Dockerfile" },
+  "workspaceFolder": "/workspace",
+  "runArgs": ["-v", "${localWorkspaceFolder}:/workspace"],
+  "remoteUser": "root",
+  "customizations": {
+    "vscode": {
+      "extensions": ["ms-vscode.cpptools", "ms-vscode.cmake-tools"]
+    }
+  }
+}

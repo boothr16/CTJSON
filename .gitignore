@@ -1,0 +1,16 @@
+# Build directories
+/build/
+/out/
+/*.exe
+/*.obj
+/*.o
+*.log
+
+# VSCode
+.vscode/
+.cmake/
+*.user
+*.sln
+
+# Linux temp
+*.swp
